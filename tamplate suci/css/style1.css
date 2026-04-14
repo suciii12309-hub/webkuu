@@ -1,0 +1,159 @@
+body {
+font-family: 'Poppins', Arial, sans-serif;
+margin: 0;
+padding: 0;
+
+/* BACKGROUND GRADIENT */
+background: linear-gradient(135deg, #bce5da, #a8e6cf, #7ac0ae);
+}
+
+/* FONT JUDUL */
+h1, h2, h3 {
+font-family: 'Playfair Display', serif;
+letter-spacing: 1px;
+}
+
+/* HEADER */
+header {
+background-color: #3c574f;
+color: #cee6da;
+padding: 15px 20px;
+text-align: center;
+}
+
+/* NAV */
+header nav ul {
+list-style-type: none;
+padding: 0;
+margin: 0;
+}
+
+header nav ul li {
+display: inline;
+margin: 0 10px;
+border-right: 1px dotted #667971;
+padding-right: 15px;
+}
+
+header nav ul li a {
+color: #a0d7b8;
+text-decoration: none;
+font-family: 'Poppins', sans-serif;
+}
+
+header nav ul li a:hover {
+font-weight: bold;
+}
+
+/* SECTION (DASHBOARD) */
+section {
+padding: 30px;
+text-align: center;
+background: linear-gradient(135deg, #2e5f4f, #3f8f73, #7ac0ae);
+border-radius: 15px;
+margin: 20px;
+box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+color: #5e786e;
+}
+
+/* CONTAINER */
+.container {
+max-width: 900px;
+margin: auto;
+padding: 30px;
+background: linear-gradient(135deg, #2e5f4f, #3f8f73, #7ac0ae);
+border-radius: 15px;
+box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+color: #eafff7;
+}
+
+/* SPACING ANTAR ELEMEN */
+section > *, .container > * {
+margin-bottom: 15px;
+}
+
+section > *:last-child,
+.container > *:last-child {
+margin-bottom: 0;
+}
+
+/* MENU */
+.menu-item {
+font-family: 'Poppins', sans-serif;
+background: rgba(255,255,255,0.15);
+padding: 20px;
+border-radius: 15px;
+margin: 15px 0;
+backdrop-filter: blur(5px);
+box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+.menu-item img {
+max-width: 40%;
+border-radius: 10px;
+box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+/* HOURS */
+#hours {
+background: linear-gradient(135deg, #3f8f73, #7ac0ae);
+padding: 40px;
+border-radius: 15px;
+}
+
+#hours p {
+font-size: 18px;
+margin: 5px 0;
+font-family: 'Poppins', sans-serif;
+color: #eafff7;
+}
+
+/* FOOTER */
+footer {
+background-color: #aae4d9;
+color: #2f5d50;
+text-align: center;
+padding: 10px;
+position: fixed;
+bottom: 0;
+width: 100%;
+font-family: 'Poppins', sans-serif;
+}
+
+/* INPUT */
+input, select {
+width: 100%;
+padding: 12px 15px;
+margin-bottom: 12px;
+border-radius: 10px;
+border: 1px solid #beebdbca;
+color: #2f5d50;
+}
+
+/* BUTTON PUTIH */
+button, .btn, input[type=submit]{
+background: #ffffff;
+color: #2f5d50;
+border: none;
+border-radius: 10px;
+padding: 12px 20px;
+cursor: pointer;
+
+/* shadow */
+box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+
+/* animasi */
+transition: all 0.3s ease;
+}
+
+/* Hover */
+button:hover, .btn:hover, input[type=submit]:hover{
+transform: translateY(-2px);
+box-shadow: 0 8px 20px rgba(0,0,0,0.25);
+}
+
+/* Klik */
+button:active, .btn:active, input[type=submit]:active{
+transform: scale(0.97);
+box-shadow: 0 3px 8px rgba(0,0,0,0.2);
+}
